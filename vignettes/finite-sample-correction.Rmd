@@ -1,0 +1,17 @@
+---
+title: "Finite-sample calibration"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Finite-sample calibration}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r}
+library(ellptest)
+set.seed(2)
+
+ns <- c(20, 50, 100)
+crit <- sapply(ns, function(n) monte_carlo_critical_value(n, p = 2, alpha = 0.05, n_mc = 5000))
+data.frame(n = ns, q_n = crit, sqrt_n_q_n = sqrt(ns) * crit)
+```

@@ -1,0 +1,23 @@
+Package: ellptest
+Title: Bridge-Extrema Lp Empirical Distribution Function Tests
+Version: 0.1.0
+Authors@R: person("Tomasz", "Kania", email = "kania@math.cas.cz", role = c("aut", "cre"))
+Description: Implements one-sample empirical distribution function tests based on
+    the statistic ((D_n^+)^p + (D_n^-)^p)^(1/p), interpolating between the
+    Kuiper statistic (p = 1) and the two-sided Kolmogorov-Smirnov statistic
+    (p = Inf). Includes asymptotic p-values, finite-sample Monte Carlo
+    calibration, finite-grid p-selection, parametric-bootstrap fitted-null calibration, and small simulation helpers.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    stats
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+URL: http://github.com/tomaszkania/lp-edf-tests-r
+BugReports: http://github.com/tomaszkania/lp-edf-tests-r/issues
